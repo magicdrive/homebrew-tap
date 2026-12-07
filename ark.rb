@@ -10,23 +10,23 @@ class Ark < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/magicdrive/ark/releases/download/v6.13.1/ark_6.13.1_darwin_arm64.tar.gz"
-      sha256 "92fdaaa9bd72449d78efb88c8745677207b7bfc5bd40be299ab6d7c6e94a3235"
+      url "https://github.com/magicdrive/ark/releases/download/v6.13.2/ark_6.13.2_darwin_arm64.tar.gz"
+      sha256 "8d9426e3dfc67f4ff26f251b7ae739651684c45bcafce3c9d8dd18025c832760"
     end
     on_intel do
-      url "https://github.com/magicdrive/ark/releases/download/v6.13.1/ark_6.13.1_darwin_amd64.tar.gz"
-      sha256 "d602f07446f3aac03d479317baf96d7390d1f8d8384862ec1489812034280288"
+      url "https://github.com/magicdrive/ark/releases/download/v6.13.2/ark_6.13.2_darwin_amd64.tar.gz"
+      sha256 "ba04be110eb07e6a4e828d7096beefc3544ac614233d425a812e065427ecc131"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/magicdrive/ark/releases/download/v6.13.1/ark_6.13.1_linux_arm64.tar.gz"
-      sha256 "3ec128c89ffa87668fe5347b4d7f2df831045e2de4f512d731d1529ffb6528a7"
+      url "https://github.com/magicdrive/ark/releases/download/v6.13.2/ark_6.13.2_linux_arm64.tar.gz"
+      sha256 "2ea3c0db3d573541a40de338d1ac8bc268ac1f4cf7d09cbe2dc7ee2bc293f508"
     end
     on_intel do
-      url "https://github.com/magicdrive/ark/releases/download/v6.13.1/ark_6.13.1_linux_amd64.tar.gz"
-      sha256 "e047c570b71ff09e511a68e0a76f7db283cc3004135479eb79305f63204e0106"
+      url "https://github.com/magicdrive/ark/releases/download/v6.13.2/ark_6.13.2_linux_amd64.tar.gz"
+      sha256 "e53af048f567e2ef81ab770b564e7bef599f1180e1e37b8aca424b0baca17f5c"
     end
   end
 
