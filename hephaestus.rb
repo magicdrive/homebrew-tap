@@ -10,23 +10,23 @@ class Hephaestus < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.1/hephaestus_1.5.1_darwin_arm64.tar.gz"
-      sha256 "89c7765ea0f73670fc0dbe0bf5737c049af0b48043d741a1f14c06bf511254fa"
+      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.2/hephaestus_1.5.2_darwin_arm64.tar.gz"
+      sha256 "de175767aa40514a38ce9e68d150f008d096c59f29bb26ca9c03d2cb3d738f56"
     end
     on_intel do
-      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.1/hephaestus_1.5.1_darwin_amd64.tar.gz"
-      sha256 "0729d5e3559475b1dc5db6274f6cb85ab61234feec218ca96c787311a3c42552"
+      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.2/hephaestus_1.5.2_darwin_amd64.tar.gz"
+      sha256 "77461aefd64394e593684f7f920c26679be62acda4c8f6ecc4550379080ec83c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.1/hephaestus_1.5.1_linux_arm64.tar.gz"
-      sha256 "c4f4d68cc34aa4ebef6a7b06abb51c5ce8b8220d96d0a4bdcb5a776b1bcd8441"
+      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.2/hephaestus_1.5.2_linux_arm64.tar.gz"
+      sha256 "2b3243182bb00094350a3a2e101bb894cbbd9d1569ee22473e00e90e02ca029c"
     end
     on_intel do
-      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.1/hephaestus_1.5.1_linux_amd64.tar.gz"
-      sha256 "9de8ebf1780bb37b1bd9800d43c15838b5800017978e9275efa9e980db952718"
+      url "https://github.com/magicdrive/hephaestus/releases/download/v1.5.2/hephaestus_1.5.2_linux_amd64.tar.gz"
+      sha256 "bd3104938004c13ed1061ad29e8f7b60c4fd1aaad48531e22e2fa165d7027cd2"
     end
   end
 
