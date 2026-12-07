@@ -10,23 +10,23 @@ class Enma < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/magicdrive/enma/releases/download/v2.1.5/enma_2.1.5_darwin_arm64.tar.gz"
-      sha256 "d2f707034db459d3add4661b81abcf2327ffe0c417a8d08a0abb5392b7694522"
+      url "https://github.com/magicdrive/enma/releases/download/v2.1.6/enma_2.1.6_darwin_arm64.tar.gz"
+      sha256 "5562280b9da36f1cc5d93fe4b637dc18aaf5cf6a50e304afe0fab8d67c9cfc31"
     end
     on_intel do
-      url "https://github.com/magicdrive/enma/releases/download/v2.1.5/enma_2.1.5_darwin_amd64.tar.gz"
-      sha256 "a179c05ae188d1ca9e76c96265426388e6250c797f0bb924671982b58ac2f6f6"
+      url "https://github.com/magicdrive/enma/releases/download/v2.1.6/enma_2.1.6_darwin_amd64.tar.gz"
+      sha256 "fdbf413eda59e64a95875ecf9eb2656223fd0226a56a97fa2b8492d33cbb8257"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/magicdrive/enma/releases/download/v2.1.5/enma_2.1.5_linux_arm64.tar.gz"
-      sha256 "943c9f9828d69698761859b792e73744dc5fbcb087b27bea56a300376bbfd0b7"
+      url "https://github.com/magicdrive/enma/releases/download/v2.1.6/enma_2.1.6_linux_arm64.tar.gz"
+      sha256 "381520a0d0778d37b5bd2ba5d942034a84c840b33497322af2c0115ef4bcebd1"
     end
     on_intel do
-      url "https://github.com/magicdrive/enma/releases/download/v2.1.5/enma_2.1.5_linux_amd64.tar.gz"
-      sha256 "76fd5b6eee647c3a4f7afa4e2dd6697675a029b2845bb662c66d3473a2b03878"
+      url "https://github.com/magicdrive/enma/releases/download/v2.1.6/enma_2.1.6_linux_amd64.tar.gz"
+      sha256 "c2ba5307aa304de0066036212306577244d04ed4c65a0cba22a28ac9c2ca23bd"
     end
   end
 
