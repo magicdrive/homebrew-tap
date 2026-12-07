@@ -10,23 +10,23 @@ class Goreg < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/magicdrive/goreg/releases/download/v1.4.5/goreg_1.4.5_darwin_arm64.tar.gz"
-      sha256 "c8334e9ff408682b42c928f33f9c0b083597ea7553627eee3a552b1d1d30c8eb"
+      url "https://github.com/magicdrive/goreg/releases/download/v1.14.6/goreg_1.14.6_darwin_arm64.tar.gz"
+      sha256 "4d8facfc74af25b303ed482c9a572e5c075aa13d367f33002db351b364c4d4a7"
     end
     on_intel do
-      url "https://github.com/magicdrive/goreg/releases/download/v1.4.5/goreg_1.4.5_darwin_amd64.tar.gz"
-      sha256 "2dd209c7f2fc2afcf48066e1cecfbf504c90a365f8fed194d37b52c77344ac91"
+      url "https://github.com/magicdrive/goreg/releases/download/v1.14.6/goreg_1.14.6_darwin_amd64.tar.gz"
+      sha256 "94dcef7cf84f0e8723825114c945e1859c41b2ed779e390edacc1f087fa768a3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/magicdrive/goreg/releases/download/v1.4.5/goreg_1.4.5_linux_arm64.tar.gz"
-      sha256 "16d01a049ad20a1abbc444eb254910b1a8e7d0956be4abd9c9de91704f3452ca"
+      url "https://github.com/magicdrive/goreg/releases/download/v1.14.6/goreg_1.14.6_linux_arm64.tar.gz"
+      sha256 "35ef53f6dac744087a3ca2f2bea39f198c8e2bb337b75911b4ef0673c1dc5dd2"
     end
     on_intel do
-      url "https://github.com/magicdrive/goreg/releases/download/v1.4.5/goreg_1.4.5_linux_amd64.tar.gz"
-      sha256 "c47a9253f6ac55f8d9437ccb25230fa1b74ea8048d00b5951b693984fe184219"
+      url "https://github.com/magicdrive/goreg/releases/download/v1.14.6/goreg_1.14.6_linux_amd64.tar.gz"
+      sha256 "02102dbb6a729e7a7e81c3d45a1e86429fb824760da5832109f8edd39c93a0f6"
     end
   end
 
