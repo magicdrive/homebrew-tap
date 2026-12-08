@@ -10,23 +10,23 @@ class Kjak < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/magicdrive/kjak/releases/download/v1.2.2/kjak_1.2.2_darwin_arm64.tar.gz"
-      sha256 "ee3bfd10275d8c55cf384ebbba30fcd9410a74aa94b23a8af65d186bc62f01c4"
+      url "https://github.com/magicdrive/kjak/releases/download/v1.2.3/kjak_1.2.3_darwin_arm64.tar.gz"
+      sha256 "2302e4c0f9face0d2d533439be98097631d570991602ef49b859bd9e69e09b47"
     end
     on_intel do
-      url "https://github.com/magicdrive/kjak/releases/download/v1.2.2/kjak_1.2.2_darwin_amd64.tar.gz"
-      sha256 "20ba0b2492e12c2019d7a3389a145e674100a189b591db357e202cba883c43d0"
+      url "https://github.com/magicdrive/kjak/releases/download/v1.2.3/kjak_1.2.3_darwin_amd64.tar.gz"
+      sha256 "7ac0385769927d724a4475a1c006f4807b0182d4a05a2012dec1ae2450e2e69f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/magicdrive/kjak/releases/download/v1.2.2/kjak_1.2.2_linux_arm64.tar.gz"
-      sha256 "534b3fba5100d25efdc6dd15a0cf17335638d43780026b847cd7f9b9480103b5"
+      url "https://github.com/magicdrive/kjak/releases/download/v1.2.3/kjak_1.2.3_linux_arm64.tar.gz"
+      sha256 "f1141052a2df67e458cf235c80c808385359677eacc2777a84ef0a3caee2f41c"
     end
     on_intel do
-      url "https://github.com/magicdrive/kjak/releases/download/v1.2.2/kjak_1.2.2_linux_amd64.tar.gz"
-      sha256 "84fbd6b0e4df16f11f874f74a8b328211d8daec0be8586221a05e00f228d4428"
+      url "https://github.com/magicdrive/kjak/releases/download/v1.2.3/kjak_1.2.3_linux_amd64.tar.gz"
+      sha256 "3b574871fc430b67baf2ffe741f2ba93356f4caec264a021b98e11d6f044759f"
     end
   end
 
